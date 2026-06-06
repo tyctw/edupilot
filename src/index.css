@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-3xl border border-white/80 shadow-2xl shadow-indigo-900/5;
+  }
+}
+
+body {
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 0% 0%, hsla(253, 100%, 94%, 1) 0px, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(225, 100%, 96%, 1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(339, 100%, 95%, 1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(190, 100%, 92%, 1) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, hsla(250, 100%, 95%, 1) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(340, 100%, 94%, 1) 0px, transparent 50%);
+  background-attachment: fixed;
+  background-size: cover;
+  @apply text-slate-800 antialiased font-sans;
+}

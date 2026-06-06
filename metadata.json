@@ -1,0 +1,6 @@
+{
+  "name": "會考後高中職選擇指南",
+  "description": "專為剛結束國中教育會考的學生設計，提供升學進路介紹、高職十五群科解析與適性小測驗，協助學生規劃未來藍圖。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
